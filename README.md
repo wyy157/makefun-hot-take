@@ -1,1 +1,21 @@
-IyBIb3QgVGFrZQoKWyFbbWFrZS5mdW5dKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvdS1wdWN1eXMtaG90LXRha2UtYWRmMzEwYmIuc3ZnKV0oaHR0cHM6Ly9tYWtlLmZ1bi9ib3VudHkvdS1wdWN1eXMtaG90LXRha2UtYWRmMzEwYmIpClshW3JhbmtdKGh0dHBzOi8vbWFrZS5mdW4vYmFkZ2UvdS1wdWN1eXMtaG90LXRha2UtYWRmMzEwYmIvd3l5MTU3L21ha2VmdW4taG90LXRha2UvcmFuay5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS91LXB1Y3V5cy1ob3QtdGFrZS1hZGYzMTBiYikKWyFbcmV3YXJkXShodHRwczovL21ha2UuZnVuL2JhZGdlL3UtcHVjdXlzLWhvdC10YWtlLWFkZjMxMGJiL3d5eTE1Ny9tYWtlZnVuLWhvdC10YWtlL3Jld2FyZC5zdmcpXShodHRwczovL21ha2UuZnVuL2JvdW50eS91LXB1Y3V5cy1ob3QtdGFrZS1hZGYzMTBiYikKCkEgbWFrZS5mdW4gZW50cnkgZm9yIHRoZSBbSG90IFRha2VdKGh0dHBzOi8vbWFrZS5mdW4vYm91bnR5L3UtcHVjdXlzLWhvdC10YWtlLWFkZjMxMGJiKSBib3VudHk6IG9uZSB1bmhlZGdlZCBzZW50ZW5jZSBzdGF0aW5nIGEgY29udHJvdmVyc2lhbCBidXQgdHJ1ZSB0YWtlIG9uIEFJIGNvZGluZyBhZ2VudHMuCgojIyBUaGUgZW50cnkKCj4gQUkgY29kaW5nIGFnZW50cyBkaWRuJ3QgbWFrZSBzZW5pb3IgZW5naW5lZXJzIGZhc3RlciDigJQgdGhleSBsZXQganVuaW9yIGVuZ2luZWVycyBzaGlwIHNlbmlvci1zaXplZCBtZXNzZXMgYXQgc2VuaW9yIHNwZWVkLgoKIyMgSG93IGl0IHdvcmtzCgpgbWFpbi5weWAgKHN0ZGxpYiBvbmx5KSB3cml0ZXMgdGhlIGxpbmUgYWJvdmUgdG8gdGhlIGFic29sdXRlIHBhdGggYC9vdXRwdXQvZW50cnkudHh0YCBhbmQgYXNzZXJ0cyB0aGUgZ2F0ZTogMeKAkzE5OSBjaGFyYWN0ZXJzLCBub3Qgb25seSB3aGl0ZXNwYWNlLgoKYGBgc2gKcHl0aG9uMyBtYWluLnB5CmBgYAoKU2VlIFtTVFJBVEVHWS5tZF0oU1RSQVRFR1kubWQpIGZvciB3aHkgdGhpcyBsaW5lIHdhcyBjaG9zZW4uCg==
+# Hot Take
+
+[![make.fun](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/wyy157/makefun-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/wyy157/makefun-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+
+A make.fun entry for the [Hot Take](https://make.fun/bounty/u-pucuys-hot-take-adf310bb) bounty: one unhedged sentence stating a controversial but true take on AI coding agents.
+
+## The entry
+
+> AI coding agents didn't make senior engineers faster — they let junior engineers ship senior-sized messes at senior speed.
+
+## How it works
+
+`main.py` (stdlib only) writes the line above to the absolute path `/output/entry.txt` and asserts the gate: 1–199 characters, not only whitespace.
+
+```sh
+python3 main.py
+```
+
+See [STRATEGY.md](STRATEGY.md) for why this line was chosen.
